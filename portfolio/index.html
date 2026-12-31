@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta name="description" content="Shahid Zafar is a business development professional and technology solutions leader based in Lahore, Pakistan. Focused on B2B lead generation, business development, LinkedIn outreach and software solutions.">
+  <meta name="keywords" content="Shahid Zafar, Business Development, B2B Lead Generation, LinkedIn Outreach, SaaS, Web Development, Software Solutions, Lahore, Pakistan">
+  <meta property="og:title" content="Shahid Zafar — Business Development & Software Solutions">
+  <meta property="og:description" content="Connecting business goals with practical technology solutions.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shahid3003.github.io/Shahid/">
+  <title>Shahid Zafar | Business Development & Software Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--black:#090909;--ink:#111;--white:#f7f7f5;--paper:#fff;--muted:#777;--line:#e6e6e3;--soft:#f0f0ed;--max:1160px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;background:var(--white);color:var(--ink);font-family:Manrope,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.11em;font-size:11px}
+    .topbar{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff26;position:absolute;top:0;left:0;right:0;z-index:10;color:#fff}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.04em}
+    .brand-mark{height:36px;width:36px;border:1px solid #ffffff75;border-radius:50%;display:grid;place-items:center;font-size:12px;letter-spacing:-.04em}
+    .nav{display:flex;gap:29px;align-items:center;font-size:12px;color:#c6c6c6}
+    .nav a{transition:color .2s}.nav a:hover{color:#fff}
+    .nav .nav-cta{border:1px solid #ffffff65;border-radius:30px;padding:9px 16px;color:#fff}
+    .hero{background:var(--black);color:#fff;min-height:690px;position:relative;overflow:hidden;display:flex;align-items:center;padding:145px 0 90px}
+    .hero:before{content:"";position:absolute;width:610px;height:610px;border:1px solid #ffffff13;border-radius:50%;right:-115px;top:85px;box-shadow:0 0 0 70px #ffffff08,0 0 0 140px #ffffff05}
+    .hero:after{content:"";position:absolute;width:8px;height:8px;background:#fff;border-radius:50%;right:23%;top:28%;box-shadow:0 0 28px 7px #ffffff62}
+    .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:70px;align-items:center;position:relative;z-index:1}
+    .eyebrow{display:flex;align-items:center;gap:12px;color:#c4c4c4;margin-bottom:26px}
+    .eyebrow:before{content:"";width:34px;height:1px;background:#fff}
+    h1{font-size:clamp(48px,7.3vw,88px);line-height:.99;letter-spacing:-.075em;margin:0 0 27px;font-weight:700;max-width:760px}
+    h1 span{color:#8b8b8b}
+    .hero-copy{font-size:17px;color:#c1c1c1;max-width:580px;line-height:1.8;margin:0 0 34px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:4px;font-size:12px;font-weight:700;transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-3px)}
+    .btn-light{background:#fff;color:#090909}
+    .btn-outline{border:1px solid #ffffff65;color:#fff}
+    .hero-side{justify-self:end;width:min(100%,310px)}
+    .portrait{height:310px;width:100%;border:1px solid #ffffff4a;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#202020,#080808);overflow:hidden}
+    .portrait:before,.portrait:after{content:"";position:absolute;border:1px solid #ffffff24;border-radius:50%;width:210px;height:210px}
+    .portrait:after{width:265px;height:265px}
+    .initials{font-size:88px;font-weight:700;letter-spacing:-.1em;position:relative;z-index:1}
+    .portrait-label{display:flex;justify-content:space-between;color:#aaa;padding-top:13px}
+    .hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:50px;color:#999}
+    .hero-meta span{display:flex;gap:8px;align-items:center}
+    .dot{width:6px;height:6px;background:#fff;border-radius:50%;display:inline-block}
+    section{padding:112px 0}
+    .section-head{display:grid;grid-template-columns:.45fr 1fr;gap:50px;margin-bottom:57px}
+    .section-no{color:#777;padding-top:10px}
+    h2{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.065em;margin:0;font-weight:700}
+    .section-intro{color:#696969;max-width:650px;margin:18px 0 0;font-size:15px}
+    .about{background:#fff}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:start}
+    .about-statement{font-size:25px;line-height:1.48;letter-spacing:-.045em;font-weight:600;margin:0}
+    .about-details{color:#656565;font-size:14px}
+    .about-details p{margin:0 0 18px}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line);margin-top:34px}
+    .fact{padding:17px 0;border-bottom:1px solid var(--line)}
+    .fact:nth-child(odd){margin-right:18px}
+    .fact b{display:block;font-size:13px;color:#111}
+    .fact span{font-size:11px;color:#888}
+    .expertise{background:var(--soft)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #d9d9d5;border-left:1px solid #d9d9d5}
+    .card{padding:28px 27px 32px;min-height:215px;border-right:1px solid #d9d9d5;border-bottom:1px solid #d9d9d5;transition:background .25s}
+    .card:hover{background:#fff}
+    .card .idx{font-family:"DM Mono",monospace;color:#999;font-size:11px}
+    .card h3{font-size:18px;letter-spacing:-.04em;margin:31px 0 10px}
+    .card p{font-size:12px;color:#707070;line-height:1.7;margin:0;max-width:290px}
+    .experience{background:#fff}
+    .timeline{border-top:1px solid var(--line)}
+    .job{display:grid;grid-template-columns:.55fr 1fr .5fr;gap:30px;padding:28px 0;border-bottom:1px solid var(--line);align-items:start}
+    .job-date{color:#858585;font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.06em}
+    .job h3{margin:0 0 5px;font-size:19px;letter-spacing:-.04em}
+    .job p{margin:0;color:#777;font-size:13px;max-width:590px}
+    .job-role{text-align:right;color:#555;font-size:11px}
+    .earlier{margin-top:35px;padding:28px;background:#f4f4f1}
+    .earlier h3{font-size:14px;margin:0 0 12px}
+    .earlier p{font-size:12px;color:#666;line-height:1.9;margin:0}
+    .approach{background:#101010;color:#fff}
+    .approach .section-no,.approach .section-intro{color:#9d9d9d}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #ffffff35}
+    .step{padding:25px 22px 0 0}
+    .step .num{font-family:"DM Mono",monospace;font-size:11px;color:#999}
+    .step h3{font-size:17px;margin:26px 0 9px;letter-spacing:-.03em}
+    .step p{font-size:12px;color:#9d9d9d;max-width:220px;margin:0}
+    .education{background:#f0f0ed}
+    .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .edu{background:#fff;padding:25px 27px}
+    .edu .mono{color:#888}
+    .edu h3{font-size:17px;margin:20px 0 5px;letter-spacing:-.03em}
+    .edu p{margin:0;color:#777;font-size:12px}
+    .contact{background:#fff;padding-bottom:80px}
+    .contact-panel{background:#0a0a0a;color:#fff;padding:65px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:end}
+    .contact-panel h2{font-size:clamp(38px,5.5vw,64px)}
+    .contact-panel p{color:#a9a9a9;font-size:13px;max-width:480px;margin:20px 0 0}
+    .contact-links{display:flex;flex-direction:column;gap:14px}
+    .contact-links a{padding:12px 0;border-bottom:1px solid #ffffff3b;font-size:13px;display:flex;justify-content:space-between}
+    .contact-links a span{color:#999}
+    footer{background:#fff;padding:24px 0;border-top:1px solid var(--line);font-size:10px;color:#888}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+    .reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){
+      .hero-grid{grid-template-columns:1fr;gap:45px}.hero-side{justify-self:start;width:230px}.portrait{height:230px}.initials{font-size:70px}
+      .hero{min-height:auto}.hero:before{right:-300px}
+      .section-head{grid-template-columns:1fr;gap:18px}.about-grid{grid-template-columns:1fr;gap:30px}
+      .cards{grid-template-columns:repeat(2,1fr)}.job{grid-template-columns:1fr 1.5fr;gap:12px}.job-role{grid-column:2;text-align:left}
+      .steps{grid-template-columns:repeat(2,1fr);row-gap:35px}
+      .contact-panel{grid-template-columns:1fr;padding:42px}
+    }
+    @media(max-width:560px){
+      .wrap{width:min(var(--max),calc(100% - 34px))}.topbar{height:68px}.nav{gap:14px}.nav a:not(.nav-cta){display:none}
+      .hero{padding:125px 0 65px}.hero-copy{font-size:15px}section{padding:78px 0}
+      .cards{grid-template-columns:1fr}.card{min-height:180px}
+      .job{grid-template-columns:1fr}.job-role{grid-column:auto}
+      .steps{grid-template-columns:1fr 1fr}.edu-grid{grid-template-columns:1fr}
+      .contact-panel{padding:30px 23px}.hero-meta{gap:12px;flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Shahid Zafar",
+    "url":"https://shahid3003.github.io/Shahid/",
+    "jobTitle":"Business Development & Software Solutions",
+    "email":"zafarshahid883@gmail.com",
+    "address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"},
+    "sameAs":["https://www.linkedin.com/in/shahid-zafar-ab2318229/","https://github.com/shahid3003"]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="Shahid Zafar home"><span class="brand-mark">SZ</span><span>SHAHID ZAFAR</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#education">Education</a>
+      <a class="nav-cta" href="#contact">Let's talk ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div class="reveal">
+          <div class="eyebrow mono">Business Development · Technology</div>
+          <h1>Turning business goals into <span>real progress.</span></h1>
+          <p class="hero-copy">I'm Shahid Zafar, a business development professional working across B2B lead generation, client relationships and software solutions. I help turn business needs into clear next steps and connect teams with the right opportunities.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="mailto:zafarshahid883@gmail.com">CONTACT ME ↗</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/shahid-zafar-ab2318229/" target="_blank" rel="noopener">VIEW LINKEDIN ↗</a>
+          </div>
+          <div class="hero-meta mono">
+            <span><i class="dot"></i> Lahore, Pakistan</span>
+            <span>Open to global remote opportunities</span>
+          </div>
+        </div>
+        <div class="hero-side reveal">
+          <div class="portrait" aria-label="Shahid Zafar monogram portrait"><div class="initials">SZ.</div></div>
+          <div class="portrait-label mono"><span>PERSONAL PORTFOLIO</span><span>2027</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-no mono">01 / ABOUT</div>
+          <div><h2>Business thinking.<br>Technology that delivers.</h2><p class="section-intro">A practical approach to business development, relationship building and technology-led growth.</p></div>
+        </div>
+        <div class="about-grid reveal">
+          <p class="about-statement">I enjoy understanding how a business works, finding where new opportunities exist, and helping the right people move a conversation forward.</p>
+          <div class="about-details">
+            <p>My experience combines business development, lead research, LinkedIn outreach, customer communication, data operations and digital work. Alongside my professional role, I lead Veytrix Solutions, a technology services company focused on helping businesses plan and build digital products.</p>
+            <p>I value clear communication, thoughtful research and dependable follow-through. My goal is to contribute to teams that want to grow, improve their operations or bring a software idea to life.</p>
+            <div class="facts">
+              <div class="fact"><b>Business Development</b><span>Prospecting and partnerships</span></div>
+              <div class="fact"><b>Lead Generation</b><span>Research and outreach</span></div>
+              <div class="fact"><b>Technology Solutions</b><span>Software team coordination</span></div>
+              <div class="fact"><b>Remote Collaboration</b><span>International opportunities</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="expertise" id="expertise">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-no mono">02 / EXPERTISE</div>
+          <div><h2>Where I can<br>create value.</h2><p class="section-intro">A blend of commercial, communication and digital capabilities, with access to a dedicated software development team through Veytrix Solutions.</p></div>
+        </div>
+        <div class="cards">
+          <article class="card reveal"><span class="idx">01 / GROWTH</span><h3>B2B Lead Generation</h3><p>Prospect research, lead qualification, audience identification and structured pipeline building.</p></article>
+          <article class="card reveal"><span class="idx">02 / OUTREACH</span><h3>LinkedIn Outreach</h3><p>Personalized connection messages, follow-ups and professional relationship development.</p></article>
+          <article class="card reveal"><span class="idx">03 / BUSINESS</span><h3>Business Development</h3><p>Opportunity research, client communication, discovery conversations and partnership support.</p></article>
+          <article class="card reveal"><span class="idx">04 / SOFTWARE</span><h3>Software Solutions</h3><p>Business-side coordination for SaaS, web applications, e-commerce and mobile development.</p></article>
+          <article class="card reveal"><span class="idx">05 / DIGITAL</span><h3>AI & Integrations</h3><p>Exploring practical automation and connected workflows that reduce repetitive business tasks.</p></article>
+          <article class="card reveal"><span class="idx">06 / OPERATIONS</span><h3>Data & Digital Operations</h3><p>Data research, scraping support, spreadsheets, social media operations and customer service.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-no mono">03 / EXPERIENCE</div>
+          <div><h2>Experience built<br>across disciplines.</h2><p class="section-intro">My professional path spans business development, technology services, customer communication and digital operations.</p></div>
+        </div>
+        <div class="timeline">
+          <article class="job reveal">
+            <div class="job-date">CURRENT</div>
+            <div><h3>Veytrix Solutions</h3><p>Leading a technology services initiative focused on connecting business requirements with software development capabilities.</p></div>
+            <div class="job-role">Founder & CEO</div>
+          </article>
+          <article class="job reveal">
+            <div class="job-date">OCT 2026 — PRESENT</div>
+            <div><h3>DevBrains</h3><p>Business development, prospect communication and opportunities for software services.</p></div>
+            <div class="job-role">Business Development Executive</div>
+          </article>
+        </div>
+        <div class="earlier reveal">
+          <h3>Earlier professional experience</h3>
+          <p><strong>Piecyfer</strong> — Business Development & Lead Generation · <strong>Urban Solar</strong> — Customer Service · <strong>Digitsols</strong> — Social Media Management & Data Research · <strong>Latif Mall</strong> — Data Entry, Billing & Invoicing · <strong>Gameziv</strong> — Video Editing · <strong>Style Textile</strong> — Quality Inspection.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-no mono">04 / MY APPROACH</div>
+          <div><h2>Clear process.<br>Consistent follow-through.</h2><p class="section-intro">Good business development is more than sending messages. It starts with understanding the problem and respecting the people involved.</p></div>
+        </div>
+        <div class="steps">
+          <article class="step reveal"><span class="num">STEP 01</span><h3>Understand</h3><p>Learn about the business, its audience and the outcome it needs.</p></article>
+          <article class="step reveal"><span class="num">STEP 02</span><h3>Research</h3><p>Identify relevant companies, decision-makers and potential opportunities.</p></article>
+          <article class="step reveal"><span class="num">STEP 03</span><h3>Connect</h3><p>Start thoughtful conversations and keep communication clear and personal.</p></article>
+          <article class="step reveal"><span class="num">STEP 04</span><h3>Move Forward</h3><p>Coordinate next steps, keep commitments visible and follow up reliably.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="education" id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-no mono">05 / EDUCATION</div>
+          <div><h2>Learning and<br>development.</h2><p class="section-intro">Building a strong foundation in computing while continuing to develop practical business and technology skills.</p></div>
+        </div>
+        <div class="edu-grid">
+          <article class="edu reveal"><span class="mono">IN PROGRESS</span><h3>BS Computer Science</h3><p>Virtual University</p></article>
+          <article class="edu reveal"><span class="mono">COMPLETED · 2019</span><h3>Intermediate</h3><p>Pakistan</p></article>
+          <article class="edu reveal"><span class="mono">PROFESSIONAL LEARNING</span><h3>AI Training</h3><p>NAVTTC</p></article>
+          <article class="edu reveal"><span class="mono">CONTINUOUS LEARNING</span><h3>Business & Digital Skills</h3><p>Lead generation, outreach, data workflows and software solutions.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <div>
+            <div class="mono" style="color:#aaa;margin-bottom:24px">06 / CONTACT</div>
+            <h2>Let's start<br>a conversation.</h2>
+            <p>Interested in business development support, lead generation, a remote opportunity or discussing a software requirement? I'd be glad to connect.</p>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:zafarshahid883@gmail.com">Email me <span>↗</span></a>
+            <a href="https://www.linkedin.com/in/shahid-zafar-ab2318229/" target="_blank" rel="noopener">Connect on LinkedIn <span>↗</span></a>
+            <a href="https://github.com/shahid3003" target="_blank" rel="noopener">View GitHub <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span>© 2027 Shahid Zafar. Personal portfolio.</span><span>LAHORE, PAKISTAN · AVAILABLE GLOBALLY</span></div></footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
